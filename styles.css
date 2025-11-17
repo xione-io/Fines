@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 10px;
+    background-image: url(heaven.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: #000000;
+}
+
+h1, h2 {
+    color: #000000;
+    text-align: center;
+    background-image: linear-gradient(to left, #a1c4fd, #c2e9fb);
+    border: #000000 2px solid;
+    margin: 3%;
+}
+
+.profile-picture {
+    text-align: center;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    overflow: hidden;
+    width: 200px;
+    height: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    margin-top: auto;
+    border: #000000 2px solid;
+}
+
+.introduction {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.links {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.hobbies, .skills, .achievements {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: #000000 2px solid;
+    background-color: rgba(122, 215, 255, 0.378);
+    font-size: large;
+    text-align: center;
+}
+
+.table, th, td {
+    width: 100%;
+    padding: 10px;
+    border: #000000 1px solid;
+    background-color: rgba(122, 215, 255, 0.378);
+    text-align: center;
+}
